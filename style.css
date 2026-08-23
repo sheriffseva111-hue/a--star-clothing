@@ -78,6 +78,8 @@ input, textarea{font-family:inherit;}
     radial-gradient(1px 1px at 70% 60%, rgba(237,234,227,0.18) 0, transparent 100%),
     radial-gradient(1.5px 1.5px at 85% 20%, rgba(198,161,91,0.3) 0, transparent 100%),
     radial-gradient(1px 1px at 40% 80%, rgba(237,234,227,0.15) 0, transparent 100%);
+    linear-gradient(180deg, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.8) 55%, rgba(0,0,0,1) 100%),
+  url('hero-bg.jpg');
   pointer-events:none;
 }
 .hero__eyebrow{
@@ -93,11 +95,11 @@ input, textarea{font-family:inherit;}
   letter-spacing:1px;
   color:var(--ink);
 }
-.hero__title span{color:var(--gold);}
+.hero__title span{color:#ffffffcc;}
 .hero__sub{
   position:relative;
   margin-top:22px; max-width:36ch;
-  color:var(--muted); font-size:15px; line-height:1.6;
+  color:#e5e5e5bf; font-size:15px; line-height:1.6;
 }
 .hero__cta{
   position:relative;
